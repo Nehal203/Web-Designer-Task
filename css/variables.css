@@ -1,0 +1,54 @@
+:root {
+  /* Primary Colors */
+  --primary-blue: #2B6EF5;
+  --primary-orange: #FF6B35;
+  --primary-gradient: linear-gradient(135deg, #5895F0 0%, #F1B662 100%);
+  --text-gradient: linear-gradient(90deg, #6FA8E0 0%, #E0A45C 100%);
+
+  /* Text Colors */
+  --text-dark: #0A0A1A;
+  --text-gray: #5A6A7A;
+  --text-light: #8A9AA8;
+  --text-white: #FFFFFF;
+  --text-muted-brand: #A8ACB3;
+
+  /* Background Colors */
+  --bg-white: #FFFFFF;
+  --bg-light: #F7F9FC;
+  --bg-card: #F0F0F0;
+  --bg-dark: #0A0A1A;
+
+  /* Border Colors */
+  --border-light: #E8EDF2;
+  --border-gray: #D0D7DE;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 20px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+  --font-size-3xl: 40px;
+  --font-size-4xl: 56px;
+  --font-size-5xl: 72px;
+
+  /* Spacing */
+  --container-max: 1200px;
+  --section-padding: 100px 0;
+  --section-padding-mobile: 60px 0;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.15);
+}

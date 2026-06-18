@@ -1,0 +1,179 @@
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  color: var(--text-dark);
+  background: var(--bg-white);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+  /* align-items: center; */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Gradient Text */
+.gradient-text {
+  background: var(--text-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Muted brand word inside headings (e.g. "Grafterr") */
+.brand-muted {
+  color: var(--text-muted-brand);
+  font-weight: 800;
+}
+
+/* Buttons */
+.btn-gradient {
+  background: var(--primary-gradient);
+  color: var(--text-white);
+  border: none;
+  padding: 10px 56px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(43, 110, 245, 0.25);
+  letter-spacing: 0.3px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(43, 110, 245, 0.35);
+}
+
+.btn-gradient:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background: var(--bg-dark);
+  color: var(--text-white);
+  border: none;
+  padding: 12px 28px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.85;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text-dark);
+  border: 1.5px solid var(--border-light);
+  padding: 16px 32px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  border-color: var(--primary-blue);
+  color: var(--primary-blue);
+}
+
+/* Loading Skeleton */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-md);
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.hero-content{
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+.skeleton-nav {
+  height: 81px;
+  width: 100%;
+  border-radius: 0;
+}
+
+.skeleton-hero {
+  height: 500px;
+  width: 100%;
+  border-radius: 0;
+}
+
+.skeleton-card {
+  height: 380px;
+  width: 100%;
+}
+
+/* Fade-in animation */
+.fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Error State */
+.error-state {
+  text-align: center;
+  padding: 100px 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.error-state .error-icon {
+  font-size: 56px;
+  margin-bottom: 24px;
+}
+
+.error-state h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: var(--text-dark);
+}
+
+.error-state p {
+  color: var(--text-gray);
+  margin-bottom: 32px;
+  font-size: var(--font-size-lg);
+}

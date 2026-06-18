@@ -1,0 +1,52 @@
+{
+  "navigation": {
+    "logo": {
+      "src": "assets/images/logo.svg",
+      "alt": "Grafterr"
+    },
+    "links": ["Products", "Solutions", "Pricing", "About"],
+    "cta": "Contact Sales"
+  },
+  "hero": {
+    "headlinePrefix": "Looking for a new",
+    "headlineGradient": "technology provider?",
+    "subheadline": "Explore our <strong>success stories</strong> to see how businesses like yours have transformed with Grafterr&rsquo;s technology.",
+    "cta": "Learn more"
+  },
+  "featuresSection": {
+    "title": "More ways Grafterr can help you",
+    "titleAccent": "grow your business",
+    "subtitle": "An award-winning, end-to-end restaurant technology &amp; payments platform, designed to streamline food service and automate complex venue operations",
+    "products": [
+      {
+        "id": 1,
+        "name": "Point of sale",
+        "description": "Streamline your ordering process with our intuitive, fast POS system built for busy restaurants.",
+        "image": "assets/images/pos.png",
+        "imageFallback": "#F0F0F0"
+      },
+      {
+        "id": 2,
+        "name": "Self-service",
+        "description": "Empower customers with self-service kiosks that reduce wait times and increase average order value.",
+        "image": "assets/images/self-service.png",
+        "imageFallback": "#F0F0F0"
+      },
+      {
+        "id": 3,
+        "name": "Kitchen management",
+        "description": "Optimize kitchen operations with real-time order tracking and streamlined ticket management.",
+        "image": "assets/images/kitchen.png",
+        "imageFallback": "#F0F0F0"
+      }
+    ]
+  },
+  "carousel": {
+    "itemsPerView": {
+      "mobile": 1,
+      "tablet": 2,
+      "desktop": 3
+    },
+    "showArrows": true
+  }
+}
